@@ -1,1 +1,1 @@
-{"notas":"Baixar e modo áudio consertados (o servidor instala yt-dlp/deno sozinho) + botão Início removido + 💡 Melhorias na engrenagem: escreve o pedido e a Muse constrói a atualização.","versao":"1.3.3","zip":"https://raw.githubusercontent.com/sciamponi/punk-tv-server/main/releases/punk-tv-server-v1.3.3.zip"}
+{"notas":"Cookies do YouTube agora se colam na ⚙ (com teste) — baixar volta a funcionar; pedidos antigos com cookies são limpos por segurança.","versao":"1.3.4","zip":"https://raw.githubusercontent.com/sciamponi/punk-tv-server/main/releases/punk-tv-server-v1.3.4.zip"}
