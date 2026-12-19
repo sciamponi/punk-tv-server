@@ -1,5 +1,17 @@
 {
-  "notas": "🔔 Novidades no WhatsApp: quem quiser se cadastra pra receber as atualizações da PUNK TV, e você avisa todo mundo com um toque.",
-  "versao": "1.6.0",
-  "zip": "https://raw.githubusercontent.com/sciamponi/punk-tv-server/main/releases/punk-tv-server-v1.6.0.zip"
+  "notas": "💬 Depoimentos de quem ouve e 🖼️ mural de fotos pra baixar — com gerador de imagens de shows e bandas em vários estilos. WhatsApp corrigido pro formato do robô api-dev. Voltou o comportamento simples: apagou a tela, vira modo áudio na hora e continua tocando.",
+  "versao": "1.7.0",
+  "zip": "https://raw.githubusercontent.com/sciamponi/punk-tv-server/main/releases/punk-tv-server-v1.7.0.zip",
+  "version": "1.7.0",
+  "data": "2026-12-19",
+  "arquivos": [
+    "server.js",
+    "package.json",
+    "classics.json",
+    "install.sh",
+    "INSTALACAO.md",
+    ".env.example",
+    "public/index.html",
+    "public/assets/og-punk-tv.jpg"
+  ]
 }
