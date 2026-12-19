@@ -1,1 +1,5 @@
-{"notas":"🔔 Avisos de nova versão no Telegram e WhatsApp (com ativar/desativar), 📣 Divulgar com anúncio da atualização e convite pra galera, e ⭐ avaliações com estrelas e comentários.","versao":"1.3.7","zip":"https://raw.githubusercontent.com/sciamponi/punk-tv-server/main/releases/punk-tv-server-v1.3.7.zip"}
+{
+  "notas": "🎤 Karaokê chegou: versão sem voz + letra sincronizada na TV, com ajuste fino do tempo da letra.",
+  "versao": "1.3.8",
+  "zip": "https://raw.githubusercontent.com/sciamponi/punk-tv-server/main/releases/punk-tv-server-v1.3.8.zip"
+}
