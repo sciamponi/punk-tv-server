@@ -1,1 +1,5 @@
-{"notas": "👥 Agora dá pra pedir acesso: quem você aprovar ganha conta própria com playlists, karaokê e downloads. ⬇ Baixar de link: cola o link do Reels ou de qualquer vídeo e baixa.", "versao": "1.5.0", "zip": "https://raw.githubusercontent.com/sciamponi/punk-tv-server/main/releases/punk-tv-server-v1.5.0.zip"}
+{
+  "notas": "🔔 Novidades no WhatsApp: quem quiser se cadastra pra receber as atualizações da PUNK TV, e você avisa todo mundo com um toque.",
+  "versao": "1.6.0",
+  "zip": "https://raw.githubusercontent.com/sciamponi/punk-tv-server/main/releases/punk-tv-server-v1.6.0.zip"
+}
