@@ -1,17 +1,1 @@
-{
-  "notas": "💬 Depoimentos de quem ouve e 🖼️ mural de fotos pra baixar — com gerador de imagens de shows e bandas em vários estilos. WhatsApp corrigido pro formato do robô api-dev. Voltou o comportamento simples: apagou a tela, vira modo áudio na hora e continua tocando.",
-  "versao": "1.7.0",
-  "zip": "https://raw.githubusercontent.com/sciamponi/punk-tv-server/main/releases/punk-tv-server-v1.7.0.zip",
-  "version": "1.7.0",
-  "data": "2026-12-19",
-  "arquivos": [
-    "server.js",
-    "package.json",
-    "classics.json",
-    "install.sh",
-    "INSTALACAO.md",
-    ".env.example",
-    "public/index.html",
-    "public/assets/og-punk-tv.jpg"
-  ]
-}
+{"arquivos":["server.js","package.json","classics.json","install.sh","INSTALACAO.md",".env.example","public/index.html","public/assets/og-punk-tv.jpg"],"data":"2026-12-19","notas":"📱 Publicar no Status do WhatsApp direto da PUNK TV: foto, vídeo ou texto, na hora ou agendado — conecta por QR Code na ⚙.","versao":"1.8.0","version":"1.8.0","zip":"https://raw.githubusercontent.com/sciamponi/punk-tv-server/main/releases/punk-tv-server-v1.8.0.zip"}
