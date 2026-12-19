@@ -1,1 +1,5 @@
-{"notas": "✉️ Convite novo: a PUNK TV é seu player de música — qualquer banda, qualquer gênero, com suas próprias playlists. Aperta o play e monta seu som!", "versao": "1.3.10", "zip": "https://raw.githubusercontent.com/sciamponi/punk-tv-server/main/releases/punk-tv-server-v1.3.10.zip"}
+{
+  "notas": "📺 Miniatura: o vídeo continua tocando fora do app. 🌙 Apagar a tela desliga a TV igual antigamente e a música continua. 🎤 Karaokê rápido, com a letra acendendo palavra por palavra e tela cheia. Avançar no controle vai pra próxima música, widget da tela bloqueada com capa grande, imagem de compartilhamento corrigida e título da página editável na ⚙.",
+  "versao": "1.3.11",
+  "zip": "https://raw.githubusercontent.com/sciamponi/punk-tv-server/main/releases/punk-tv-server-v1.3.11.zip"
+}
