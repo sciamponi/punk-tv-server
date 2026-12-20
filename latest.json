@@ -11,8 +11,8 @@
     "public/assets/shadow-rock.jpg"
   ],
   "data": "2026-12-19",
-  "notas": "🖼️ Gerador de imagens ligado na KVAPI de verdade: escolhe formato e estilo, pode anexar imagem de referência, mostra o saldo e salva a imagem no mural. E agora dá pra conectar outra Muse no 💡 Melhorias, cada uma com seu código.",
-  "versao": "1.12.0",
-  "version": "1.12.0",
-  "zip": "https://raw.githubusercontent.com/sciamponi/punk-tv-server/main/releases/punk-tv-server-v1.12.0.zip"
+  "notas": "📣 Botão pra notificar assinantes depois de atualizar + menus em sanfona: abrir um recolhe o outro.",
+  "versao": "1.12.2",
+  "version": "1.12.2",
+  "zip": "https://raw.githubusercontent.com/sciamponi/punk-tv-server/main/releases/punk-tv-server-v1.12.2.zip"
 }
