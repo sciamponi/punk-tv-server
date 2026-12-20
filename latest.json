@@ -11,8 +11,8 @@
     "public/assets/shadow-rock.jpg"
   ],
   "data": "2026-12-19",
-  "notas": "📱 Robô sem link duplicado + prévia antes de enviar: o link não vai mais repetido nas mensagens do robô (com foto/vídeo, a mídia entra rotulada 🖼️/🎬) e, ao tocar em Enviar pelo robô, abre um modal com a prévia exata da mensagem, a lista de contatos que vão receber e o botão Enviar — nada sai antes de você conferir.",
-  "versao": "1.11.5",
-  "version": "1.11.5",
-  "zip": "https://raw.githubusercontent.com/sciamponi/punk-tv-server/main/releases/punk-tv-server-v1.11.5.zip"
+  "notas": "🖼️ Gerador de imagens ligado na KVAPI de verdade: escolhe formato e estilo, pode anexar imagem de referência, mostra o saldo e salva a imagem no mural. E agora dá pra conectar outra Muse no 💡 Melhorias, cada uma com seu código.",
+  "versao": "1.12.0",
+  "version": "1.12.0",
+  "zip": "https://raw.githubusercontent.com/sciamponi/punk-tv-server/main/releases/punk-tv-server-v1.12.0.zip"
 }
