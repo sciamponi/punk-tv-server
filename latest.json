@@ -11,8 +11,8 @@
     "public/assets/shadow-rock.jpg"
   ],
   "data": "2026-12-19",
-  "notas": "💡 Melhorias é fila, não chat: o card agora explica que a Muse faz 1 pedido por vez em ordem de chegada, o cabeçalho da fila mostra 🔨 Fazendo agora, ⏭️ Próxima e as posições seguintes, e o 💬 Pedidos recebidos avisa que é o chat da galera com a admin.",
-  "versao": "1.11.4",
-  "version": "1.11.4",
-  "zip": "https://raw.githubusercontent.com/sciamponi/punk-tv-server/main/releases/punk-tv-server-v1.11.4.zip"
+  "notas": "📱 Robô sem link duplicado + prévia antes de enviar: o link não vai mais repetido nas mensagens do robô (com foto/vídeo, a mídia entra rotulada 🖼️/🎬) e, ao tocar em Enviar pelo robô, abre um modal com a prévia exata da mensagem, a lista de contatos que vão receber e o botão Enviar — nada sai antes de você conferir.",
+  "versao": "1.11.5",
+  "version": "1.11.5",
+  "zip": "https://raw.githubusercontent.com/sciamponi/punk-tv-server/main/releases/punk-tv-server-v1.11.5.zip"
 }
