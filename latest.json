@@ -1,18 +1,1 @@
-{
-  "arquivos": [
-    "server.js",
-    "package.json",
-    "classics.json",
-    "install.sh",
-    "INSTALACAO.md",
-    ".env.example",
-    "public/index.html",
-    "public/assets/og-punk-tv.jpg",
-    "public/assets/shadow-rock.jpg"
-  ],
-  "data": "2026-12-19",
-  "notas": "📣 Botão pra notificar assinantes depois de atualizar + menus em sanfona: abrir um recolhe o outro.",
-  "versao": "1.12.2",
-  "version": "1.12.2",
-  "zip": "https://raw.githubusercontent.com/sciamponi/punk-tv-server/main/releases/punk-tv-server-v1.12.2.zip"
-}
+{"arquivos":["server.js","package.json","classics.json","install.sh","INSTALACAO.md",".env.example","public/index.html","public/assets/og-punk-tv.jpg","public/assets/shadow-rock.jpg"],"data":"2026-12-19","notas":"⭐🖼️ Avaliações e Mural saíram do rodapé e foram pro menu.","versao":"1.12.3","version":"1.12.3","zip":"https://raw.githubusercontent.com/sciamponi/punk-tv-server/main/releases/punk-tv-server-v1.12.3.zip"}
