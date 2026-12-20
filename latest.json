@@ -1,1 +1,18 @@
-{"arquivos": ["server.js", "package.json", "classics.json", "install.sh", "INSTALACAO.md", ".env.example", "public/index.html", "public/assets/og-punk-tv.jpg", "public/assets/shadow-rock.jpg"], "data": "2026-12-19", "notas": "⚙ Menu de configurações em tela cheia sem rolar o fundo, Novidades, Depoimentos, Sugestões e Pedidos saíram do rodapé pro menu, e 🎓 tour guiado pra conhecer a TV.", "versao": "1.11.3", "version": "1.11.3", "zip": "https://raw.githubusercontent.com/sciamponi/punk-tv-server/main/releases/punk-tv-server-v1.11.3.zip"}
+{
+  "arquivos": [
+    "server.js",
+    "package.json",
+    "classics.json",
+    "install.sh",
+    "INSTALACAO.md",
+    ".env.example",
+    "public/index.html",
+    "public/assets/og-punk-tv.jpg",
+    "public/assets/shadow-rock.jpg"
+  ],
+  "data": "2026-12-19",
+  "notas": "💡 Melhorias é fila, não chat: o card agora explica que a Muse faz 1 pedido por vez em ordem de chegada, o cabeçalho da fila mostra 🔨 Fazendo agora, ⏭️ Próxima e as posições seguintes, e o 💬 Pedidos recebidos avisa que é o chat da galera com a admin.",
+  "versao": "1.11.4",
+  "version": "1.11.4",
+  "zip": "https://raw.githubusercontent.com/sciamponi/punk-tv-server/main/releases/punk-tv-server-v1.11.4.zip"
+}
